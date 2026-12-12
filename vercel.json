@@ -1,0 +1,1 @@
+{"cleanUrls":true,"rewrites":[{"destination":"/index.html","source":"/about"},{"destination":"/index.html","source":"/works"},{"destination":"/index.html","source":"/history"},{"destination":"/index.html","source":"/(.*)"}]}
