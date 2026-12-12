@@ -4326,6 +4326,9 @@
       font-size: 0.94rem;
       color: var(--coral-deep);
     }
+    /* Keep button glow inside the note card (card padding < default btn shadow) */
+    .about-note-item .btn-primary { box-shadow: 0 4px 10px rgba(var(--th-rgb8), 0.24); }
+    .about-note-item .btn-yuzu { box-shadow: 0 4px 10px rgba(217, 147, 0, 0.18); }
     @media (max-width: 820px) {
       .about-grid, .about-notes-grid { grid-template-columns: 1fr; }
     }
