@@ -6993,7 +6993,7 @@ html, body { overflow-x: clip; }
    ========================================================================== */
 
 /* --- (b) Home grounds: sections sit on the sheet colour, bodies open --- */
-#view-home .folder-sec { background: var(--cream); }
+#view-home .folder-sec { background: var(--cream); border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-card); }
 #view-home .folder-body { background: transparent !important; }
 
 /* --- (a) Silver nav: pale ice glass bar, ink text, deep-accent current --- */
