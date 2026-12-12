@@ -1,1 +1,9 @@
-{"cleanUrls":true,"rewrites":[{"destination":"/index.html","source":"/about"},{"destination":"/index.html","source":"/works"},{"destination":"/index.html","source":"/history"},{"destination":"/index.html","source":"/(.*)"}]}
+{
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/about", "destination": "/" },
+    { "source": "/works", "destination": "/" },
+    { "source": "/history", "destination": "/" },
+    { "source": "/(.*)", "destination": "/" }
+  ]
+}
