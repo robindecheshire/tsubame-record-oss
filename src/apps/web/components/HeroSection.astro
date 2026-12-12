@@ -21,7 +21,7 @@ import { CATALOG_META } from "@data/catalog-meta";
                   (function () {
                     try {
                       var t = document.documentElement.dataset.theme;
-                      var nxt = t === "coral" ? "yuzu" : "coral";
+                      var mo = new Date().getMonth() + 1; var winter = mo === 12 || mo === 1 || mo === 2; var nxt = t === "coral" ? (winter ? "silver" : "yuzu") : t === "silver" ? "yuzu" : "coral";
                       var b = document.getElementById("swallow-btn-bird");
                       if (b) b.setAttribute("src", "/assets/brand/noto-bird-theme-" + nxt + ".webp");
                     } catch (e) {}

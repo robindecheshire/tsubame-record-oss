@@ -182,7 +182,7 @@
     var THEME_BIRDS = {
       yuzu: "/assets/brand/noto-bird-theme-yuzu.webp",
       coral: "/assets/brand/noto-bird-theme-coral.webp",
-      silver: "/assets/brand/noto-bird-theme-silver.svg"
+      silver: "/assets/brand/noto-bird-theme-silver.webp"
     };
     var isThemeTransitioning = false;
     var lastThemeSwitchAt = 0;
