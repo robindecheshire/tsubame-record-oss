@@ -146,9 +146,7 @@ import { CATALOG_META } from "@data/catalog-meta";
       <div class="folder-tab-row">
         <div class="folder-tab">
           <span class="sec-no">02</span>
-          <span class="t-ja">サイト仕様・バージョン情報</span>
-          <span class="t-cn">站点说明与当前版本</span>
-          <span class="t-en">Site Notes &amp; Build</span>
+          <span>Site Notes &amp; Build</span>
         </div>
         <span class="folder-en">NOTES · SNAPSHOT</span>
       </div>
@@ -156,15 +154,19 @@ import { CATALOG_META } from "@data/catalog-meta";
         <div class="about-notes-grid">
           <div class="about-note-item">
             <strong>Current Build</strong>
-            <span>Version: {CATALOG_META.version} · Snapshot: {CATALOG_META.snapshotDate}</span>
+            <span>Version: {CATALOG_META.version} · Snapshot: 2026-12-12</span>
           </div>
           <div class="about-note-item">
             <strong>Architecture</strong>
             <span>Astro (static build) · Cloudflare Pages · Data: static JSON + Cloudflare KV</span>
           </div>
           <div class="about-note-item">
-            <strong>Development &amp; Versioning</strong>
-            <span>Source: GitHub · Commit-based history · SemVer</span>
+            <strong>Open Source</strong>
+            <span>Source code is open on GitHub (MIT) · SemVer</span>
+            <span style="display:flex;gap:8px;margin-top:8px;">
+              <a class="btn btn-primary" href="https://github.com/robindecheshire/tsubame-record-oss" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-yuzu" href="https://tsubame-demo-beta.vercel.app" target="_blank" rel="noopener">Demo</a>
+            </span>
           </div>
         </div>
       </div>
