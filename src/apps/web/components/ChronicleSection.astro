@@ -1,0 +1,85 @@
+---
+import chronicle from "../../../../public/data/chronicle.json";
+
+// v1.13.0: entries are rendered client-side from /data/chronicle.json in the
+// active language only (see the chronicle module in web-client.js). This file
+// keeps only the section chrome and the build-time counts for the filter pills.
+const CATS = {
+  work: { ja: "作品", cn: "作品", en: "Works" },
+  event: { ja: "催事", cn: "活动", en: "Events" },
+  stream: { ja: "配信", cn: "直播", en: "Streams" },
+  milestone: { ja: "節目", cn: "里程碑", en: "Milestones" },
+  daily: { ja: "日常", cn: "日常", en: "Daily" },
+  media: { ja: "媒体", cn: "媒体", en: "Media" },
+};
+const CAT_ORDER = ["work", "event", "stream", "milestone", "daily", "media"] as const satisfies readonly (keyof typeof CATS)[];
+
+const counts = new Map<string, number>();
+for (const entry of chronicle) {
+  counts.set(entry.category, (counts.get(entry.category) ?? 0) + 1);
+}
+const total = chronicle.length;
+
+const yearNums = chronicle.map((e) => Number(e.date.slice(0, 4)));
+const yMin = Math.min.apply(null, yearNums);
+const yMax = Math.max.apply(null, yearNums);
+---
+
+<section class="folder-sec" id="chronicle">
+  <div class="folder-tab-row">
+    <div class="folder-tab">
+      <span class="sec-no">02</span>
+      <span class="t-ja">活動のあゆみ — 編年</span>
+      <span class="t-cn">活动轨迹 — 编年</span>
+      <span class="t-en">Activity History — Chronicle</span>
+    </div>
+    <span class="folder-en">Chronicle · {yMin}–{yMax}</span>
+  </div>
+  <div class="folder-body">
+    <p class="sec-lede">
+      <span class="t-ja">2017年から現在までの記録を、編年順に収録しています。各条には出典を付し、一手資料で確認できないものは収録していません。2012–2016年は一手資料が残っていないため未収録です。</span>
+      <span class="t-cn">按编年顺序收录 2017 年至今的记录。每条均标注出处，无法以一手资料确认的内容不予收录。2012–2016 年因一手资料未能留存，未予收录。</span>
+      <span class="t-en">Records from 2017 to the present, arranged in chronological order. Each entry carries its source, and anything that cannot be confirmed from primary sources is left out. 2012–2016 are not included, as no primary sources from those years remain.</span>
+    </p>
+
+    <div class="otd-strip" id="otd-strip">
+      <div class="otd-head">
+        <span class="otd-title">🗓 <span class="t-ja">記念日・今日の記録</span><span class="t-cn">纪念日与今日记录</span><span class="t-en">Special Dates &amp; Today's Record</span></span>
+        <div class="otd-pills" role="group" aria-label="記念日切替">
+          <button type="button" class="otd-pill" data-otd="today" aria-pressed="true"><span class="t-ja">✨ 今日</span><span class="t-cn">✨ 今天</span><span class="t-en">✨ Today</span></button>
+          <button type="button" class="otd-pill" data-otd="bday" aria-pressed="false"><span class="t-ja">10/21 🎂 お誕生日</span><span class="t-cn">10/21 🎂 生日</span><span class="t-en">10/21 🎂 Birthday</span></button>
+          <button type="button" class="otd-pill" data-otd="circle" aria-pressed="false"><span class="t-ja">4/1 🌸 つばめいと</span><span class="t-cn">4/1 🌸 自社团纪念日</span><span class="t-en">4/1 🌸 Tsubameito</span></button>
+          <button type="button" class="otd-pill" data-otd="live" aria-pressed="false">10/24 ✈️ FIRST FLIGHT</button>
+        </div>
+      </div>
+      <div class="otd-body" id="otd-body"></div>
+      <div class="otd-badge-row" id="otd-badges"></div>
+            </div>
+
+    <div class="chr-pill-row chr-pills-top" id="chr-pills">
+            <button type="button" class="chr-fpill" data-cat="all" aria-pressed="true"><span class="t-ja">全て</span><span class="t-cn">全部</span><span class="t-en">All</span><span class="n">{total}</span></button>
+            {CAT_ORDER.map((c) => (
+              <button type="button" class="chr-fpill" data-cat={c} aria-pressed="false"><span class="t-ja">{CATS[c].ja}</span><span class="t-cn">{CATS[c].cn}</span><span class="t-en">{CATS[c].en}</span><span class="n">{counts.get(c) ?? 0}</span></button>
+            ))}
+          </div>
+
+      <div class="chr-tools">
+        <div class="chr-search">
+          <span class="mag">⌕</span>
+          <input id="chr-q" type="search" placeholder="記録を検索（作品名・キーワード・RJ番号）" />
+        </div>
+        <div class="chr-head">
+          <span class="chr-cnt" id="chr-cnt">{total} 件を表示（全 {total} 件中）</span>
+          <span class="chr-legend"><span class="t-ja">破線タグは出典未確認</span><span class="t-cn">虚线标签为出处未核实</span><span class="t-en">Dashed tag: source unverified</span></span>
+        </div>
+      </div>
+
+    <div class="chr-tl" id="chr-tl">
+      <div id="chr-blocks"></div>
+      <div class="chr-empty" id="chr-empty" hidden>
+        <span class="t-ja">該当する記録がありません。</span><span class="t-cn">没有符合条件的记录。</span><span class="t-en">No records match your search.</span>
+      </div>
+    </div>
+
+  </div>
+</section>

@@ -1,0 +1,19 @@
+<section class="admin-panel" id="panel-weight" data-module="weight" hidden>
+  <div class="panel-header">
+    <h2><span class="t-ja">編年の重み</span><span class="t-cn">编年权重</span><span class="t-en">Record Weight</span> <span class="count" id="wt-count">0</span></h2>
+    <p>
+      <span class="t-ja">展開した編年では、高亮（16件）以外の全記録が月ごとのまとめカードに折り畳まれます。ここでは記録ごとに「全カードとして固定」できます。重み（分類の基本点＋出典リンクの有無）は、まとめカードのプレビュー選定とここの表示に使われます。「全カード」で固定、「折り畳む」で明示的に折り畳み、「自動に戻す」で指定を取り消します。</span>
+      <span class="t-cn">展开后的编年里，除高亮（16 条）外全部记录都按月折叠进摘要卡。这里可以逐条把某条「钉为全卡」。权重（分类基础分＋是否有出处链接）用于摘要卡预览选定与此页显示。「全卡」钉住、「折叠」显式折叠、「恢复自动」撤销指定。</span>
+      <span class="t-en">In the expanded Chronicle every record except the 16 highlights folds into its month's digest card. Here you can pin any record to stay a full card. Weight (category base + linked source) drives digest previews and this list's display. “Full card” pins, “Fold” folds explicitly, “Back to auto” removes the override.</span>
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="row">
+      <div class="grow"><input type="text" id="wt-q" placeholder="e001 / 2023-11-30 / タイトルで検索" /></div>
+      <button type="button" class="btn mini" id="wt-reset"><span class="t-ja">全指定を初期に戻す</span><span class="t-cn">全部指定恢复自动</span><span class="t-en">Reset all overrides</span></button>
+    </div>
+    <p class="status" id="status-weight"></p>
+    <div id="wt-list"></div>
+  </div>
+</section>

@@ -1,0 +1,31 @@
+<section class="admin-panel" id="panel-emoji" data-module="emoji" hidden>
+  <div class="panel-header">
+    <h2><span class="t-ja">タイトル絵文字</span><span class="t-cn">标题表情</span><span class="t-en">Title Emoji</span> <span class="count" id="em-count">0</span></h2>
+    <p>
+      <span class="t-ja">編年の各記録タイトルに付く絵文字です。優先順位は「個別指定 ＞ 物語の絵文字（自動） ＞ 分類デフォルト」。個別指定を空欄で保存すると、その記録は絵文字なしになります。「自動に戻す」で個別指定を取り消します。</span>
+      <span class="t-cn">编年每条记录标题前的表情。优先级：单独指定 ＞ 故事自带（自动）＞ 分类默认。单独指定留空保存 = 该条不显示表情；「恢复自动」撤销单独指定。</span>
+      <span class="t-en">The emoji prefixed to each Chronicle record title. Priority: per-entry override &gt; almanac story emoji (auto) &gt; category default. Saving an empty override hides the emoji for that entry; “Back to auto” removes the override.</span>
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="row">
+      <div class="grow"><label>日常 daily<br /><input type="text" id="em-cat-daily" maxlength="16" /></label></div>
+      <div class="grow"><label>里程碑 milestone<br /><input type="text" id="em-cat-milestone" maxlength="16" /></label></div>
+      <div class="grow"><label>媒体 media<br /><input type="text" id="em-cat-media" maxlength="16" /></label></div>
+      <div class="grow"><label>作品 work<br /><input type="text" id="em-cat-work" maxlength="16" /></label></div>
+      <div class="grow"><label>活动 event<br /><input type="text" id="em-cat-event" maxlength="16" /></label></div>
+      <div class="grow"><label>配信 stream<br /><input type="text" id="em-cat-stream" maxlength="16" /></label></div>
+    </div>
+    <div class="row" style="margin-top:12px">
+      <button type="button" class="btn btn-primary mini" id="em-cats-save"><span class="t-ja">分類デフォルトを保存</span><span class="t-cn">保存分类默认</span><span class="t-en">Save category defaults</span></button>
+      <div class="spacer"></div>
+      <button type="button" class="btn mini" id="em-reset"><span class="t-ja">全設定を初期に戻す</span><span class="t-cn">全部恢复默认</span><span class="t-en">Reset all settings</span></button>
+    </div>
+    <div class="row" style="margin-top:12px">
+      <div class="grow"><input type="text" id="em-q" placeholder="e001 / 2023-11-30 / タイトルで検索" /></div>
+    </div>
+    <p class="status" id="status-emoji"></p>
+    <div id="em-list"></div>
+  </div>
+</section>

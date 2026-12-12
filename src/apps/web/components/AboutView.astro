@@ -1,0 +1,173 @@
+---
+import { CATALOG_META } from "@data/catalog-meta";
+---
+<div id="view-about" hidden>
+  <main class="wrap arch-wrap">
+    <section class="folder-sec" style="margin-top:0">
+      <div class="folder-tab-row">
+        <div class="folder-tab">
+          <span class="sec-no">01</span>
+          <span class="t-ja">このサイトについて・収録範囲</span>
+          <span class="t-cn">关于本站与收录范围</span>
+          <span class="t-en">About This Archive &amp; Scope</span>
+        </div>
+        <span class="folder-en">SCOPE · DATA · BOUNDARIES</span>
+      </div>
+      <div class="folder-body">
+        <p class="sec-lede">
+          <span class="t-ja">本サイトは、声優・柚木つばめの作品および活動に関する公開情報を収集・整理・記録する、非公式・非営利の個人運営サイトです。柚木つばめご本人および各関係団体とは一切関係ありません。</span>
+          <span class="t-cn">本站为非官方、非营利性质的个人运营网站，旨在收集、整理并记录声优柚木つばめ的作品及活动之公开信息。本站与柚木つばめ本人及各相关团体不存在任何关系。</span>
+          <span class="t-en">This website is an unofficial, non-profit, personally operated archive that collects, organises and records public information concerning the works and activities of voice actress [ARTIST NAME]. It has no affiliation whatsoever with [ARTIST NAME] herself or with any related organisation.</span>
+        </p>
+
+        <div class="about-grid">
+          <div class="sub-card about-card">
+            <h3>
+              <span class="t-ja">収録範囲および情報源</span>
+              <span class="t-cn">收录范围与信息来源</span>
+              <span class="t-en">Coverage &amp; Sources</span>
+            </h3>
+            <ul class="about-list">
+              <li>
+                <span class="t-ja"><b>収録対象</b>：DLsiteで公開されている作品を主な収録対象とし、現在<b class="works-total-cnt">{CATALOG_META.worksTotalFormatted}</b>作・<b class="circles-total-cnt">{CATALOG_META.circlesTotalFormatted}</b>サークルの公開情報を収録しています。収録対象は音声作品のみとし、ゲームなど他媒体への声の出演は含みません。FANZA独占作品は別枠「ANNEX」に分類し、通常の集計には含めません。</span>
+                <span class="t-cn"><b>收录对象</b>：以 DLsite 公开的作品信息为主要收录对象，目前共收录 <b class="works-total-cnt">{CATALOG_META.worksTotalFormatted}</b> 部作品、<b class="circles-total-cnt">{CATALOG_META.circlesTotalFormatted}</b> 个社团的公开信息。收录范围仅限音声作品；游戏等其他媒介中的配音出演不纳入收录。FANZA 独占作品另列于附表「ANNEX」，不计入主档案的统计。</span>
+                <span class="t-en"><b>Coverage</b>: This archive primarily covers work information published on DLsite, currently comprising <b class="works-total-cnt">{CATALOG_META.worksTotalFormatted}</b> works from <b class="circles-total-cnt">{CATALOG_META.circlesTotalFormatted}</b> circles. Coverage is limited to audio works; voice appearances in games and other media are not included. FANZA-exclusive works are classified separately in the Annex and are not included in the main totals.</span>
+              </li>
+              <li>
+                <span class="t-ja"><b>情報源</b>：掲載内容は、公式に公開された作品情報およびご本人の公開発言・記録のみに基づきます。非公開の情報は一切使用しません。</span>
+                <span class="t-cn"><b>信息来源</b>：本站所载信息仅以官方公开的作品信息及本人公开发布的发言与记录为据，不使用任何非公开来源。</span>
+                <span class="t-en"><b>Sources</b>: All information published on this site is based solely on officially released work information and on statements and records made public by the artist herself. No non-public sources are used.</span>
+              </li>
+              <li>
+                <span class="t-ja"><b>年齢区分への対応</b>：初期表示は全年齢およびR-15作品に限定します。R18作品は年齢確認後に限り書誌情報のみを表示し、ジャケット画像は掲載しません。</span>
+                <span class="t-cn"><b>年龄分级处理</b>：默认显示范围仅限全年龄及 R-15 作品。R18 作品仅在完成年龄确认后显示书目信息，且不刊载封面图片。</span>
+                <span class="t-en"><b>Age Ratings</b>: The default display is limited to all-ages and R-15 works. R18 works are shown as bibliographic records only, following age confirmation, and no cover images are published.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="sub-card about-card">
+            <h3>
+              <span class="t-ja">数値の取り扱いおよび正確性</span>
+              <span class="t-cn">数据口径与准确性</span>
+              <span class="t-en">Figures &amp; Accuracy</span>
+            </h3>
+            <ul class="about-list">
+              <li>
+                <span class="t-ja"><b>数値の基準</b>：販売数等の数値は、各作品ページに掲載された値をそのまま記録します。異なる版の数値を合算することはありません。</span>
+                <span class="t-cn"><b>统计口径</b>：销量等数据均按每部作品原本页面所载数值原样记录，不将不同版本之数值合并计算。</span>
+                <span class="t-en"><b>Basis of Figures</b>: Sales and other figures are recorded exactly as published on each work's original page. Figures from different editions are never combined.</span>
+              </li>
+              <li>
+                <span class="t-ja"><b>集計単位</b>：集計は作品（製品）ごとに行います。同一タイトルであっても、版が異なる場合はそれぞれ別の作品として記録します。</span>
+                <span class="t-cn"><b>统计单位</b>：统计以每部作品（产品）为单位。同一标题如版本不同，分别作为独立作品记录。</span>
+                <span class="t-en"><b>Unit of Counting</b>: Figures are compiled per work (product). Different editions of the same title are recorded as separate works.</span>
+              </li>
+              <li>
+                <span class="t-ja"><b>正確性</b>：掲載数値は定期的に公式ページと照合し、誤りを確認した場合は速やかに訂正します。正確な最新情報は各公式窓口の発表をご確認ください。</span>
+                <span class="t-cn"><b>准确性</b>：本站数值定期与原始页面核对，发现错误将及时订正。正式信息请以各官方渠道发布的内容为准。</span>
+                <span class="t-en"><b>Accuracy</b>: Figures are re-checked against their sources on a regular cycle, and any error found is corrected promptly. Please refer to official channels for authoritative information.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="sub-card about-card">
+            <h3>
+              <span class="t-ja">著作権および権利関係</span>
+              <span class="t-cn">著作权与权利归属</span>
+              <span class="t-en">Copyright &amp; Rights</span>
+            </h3>
+            <ul class="about-list">
+              <li>
+                <span class="t-ja"><b>権利の帰属</b>：本サイトに掲載する作品情報・名称・画像その他のコンテンツに関する一切の権利は、柚木つばめおよび各サークル・制作元・権利者に帰属します。</span>
+                <span class="t-cn"><b>权利归属</b>：本站所载作品信息、名称、图片及其他内容之一切权利，均归柚木つばめ本人及各社团、制作方及权利人所有。</span>
+                <span class="t-en"><b>Ownership</b>: All rights in the work information, names, images and other content published on this site belong to [ARTIST NAME] and to the respective circles, producers and rights holders.</span>
+              </li>
+              <li>
+                <span class="t-ja"><b>購入および利用</b>：作品の購入および再生は、必ず公式の販売窓口をご利用ください。本サイトは、作品の販売、配信または再生を行うものではありません。</span>
+                <span class="t-cn"><b>购买与使用</b>：作品的购买与播放请务必通过官方销售渠道进行。本站不从事作品的销售、发行或播放。</span>
+                <span class="t-en"><b>Purchases</b>: Please purchase and play works exclusively through official sales channels. This site does not sell, distribute or stream any works.</span>
+              </li>
+              <li>
+                <span class="t-ja"><b>画像について</b>：掲載しているジャケット画像は公開ページ上のサムネイルを使用しており、その権利は各権利者に帰属します。</span>
+                <span class="t-cn"><b>关于图片</b>：本站所载封面图片为公开列表中显示的缩略图，其权利归各权利人所有。</span>
+                <span class="t-en"><b>Images</b>: Cover images shown on this site are the thumbnails displayed in public listings, and all rights in them belong to the respective rights holders.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="sub-card about-card">
+            <h3>
+              <span class="t-ja">権利者からのお申し出への対応</span>
+              <span class="t-cn">权利人申诉处理</span>
+              <span class="t-en">Requests from Rights Holders</span>
+            </h3>
+            <ul class="about-list">
+              <li>
+                <span class="t-ja"><b>お申し出の受付</b>：ご本人様および各権利者様は、ご自身の権利に関する範囲で、掲載内容の確認・修正・削除・公開停止をいつでもお申し出いただけます。</span>
+                <span class="t-cn"><b>受理范围</b>：柚木つばめ本人及各权利人，可就其自身权利所涉范围，随时向本站提出对所载内容进行确认、修正、删除或停止公开的要求。</span>
+                <span class="t-en"><b>Submitting a Request</b>: [ARTIST NAME] and any rights holder may at any time request the review, correction or removal of content on this site, or the suspension of its publication, within the scope of their own rights.</span>
+              </li>
+              <li>
+                <span class="t-ja"><b>本人確認</b>：お申し出の際は、ご本人または権利者であることを確認するため、X認証による専用窓口またはメール（contact@example.com）をご利用ください。</span>
+                <span class="t-cn"><b>身份确认</b>：提出要求时，为确认权利人身份，请使用经 X 认证的专用窗口，或通过联系邮箱（contact@example.com）与本站联系。</span>
+                <span class="t-en"><b>Verification</b>: To verify the identity of the requesting party, requests should be submitted via the dedicated X-authenticated contact window or by email to contact@example.com.</span>
+              </li>
+              <li>
+                <span class="t-ja"><b>対応方針</b>：ご本人または権利者からのお申し出であることを確認次第、速やかに該当内容の修正・削除・公開停止を行います。</span>
+                <span class="t-cn"><b>处理方针</b>：经确认属正当要求者，本站将不迟延地对相关内容进行修正、删除或停止公开。</span>
+                <span class="t-en"><b>Response</b>: Where a request is confirmed to be legitimate, the relevant content will be corrected, removed or unpublished without delay.</span>
+              </li>
+            </ul>
+          </div>
+
+                  </div>
+        <div class="about-actions about-actions-bar">
+          <button type="button" class="btn btn-primary" data-open-owner-modal>
+            <span class="t-ja">ご本人様・関係者様窓口を開く</span>
+            <span class="t-cn">打开本人及权利人联络窗口</span>
+            <span class="t-en">Open Rights &amp; Artist Inquiry</span>
+          </button>
+          <a class="btn btn-soft" href="https://yuzuki-tsubame.com/" target="_blank" rel="noopener">
+            <span class="t-ja">公式サイト ↗</span>
+            <span class="t-cn">前往官方网站 ↗</span>
+            <span class="t-en">Official Website ↗</span>
+          </a>
+          <a class="btn btn-soft" href="https://github.com/robindecheshire/tsubame-record-oss" target="_blank" rel="noopener">
+            <span class="t-ja">あなたの推しにも（オープンソース）↗</span>
+            <span class="t-cn">为你的推也建一个（开源）↗</span>
+            <span class="t-en">Fork it for your oshi (open source) ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="folder-sec">
+      <div class="folder-tab-row">
+        <div class="folder-tab">
+          <span class="sec-no">02</span>
+          <span class="t-ja">サイト仕様・バージョン情報</span>
+          <span class="t-cn">站点说明与当前版本</span>
+          <span class="t-en">Site Notes &amp; Build</span>
+        </div>
+        <span class="folder-en">NOTES · SNAPSHOT</span>
+      </div>
+      <div class="folder-body">
+        <div class="about-notes-grid">
+          <div class="about-note-item">
+            <strong>Current Build</strong>
+            <span>Version: {CATALOG_META.version} · Snapshot: {CATALOG_META.snapshotDate}</span>
+          </div>
+          <div class="about-note-item">
+            <strong>Architecture</strong>
+            <span>Astro (static build) · Cloudflare Pages · Data: static JSON + Cloudflare KV</span>
+          </div>
+          <div class="about-note-item">
+            <strong>Development &amp; Versioning</strong>
+            <span>Source: GitHub · Commit-based history · SemVer</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>

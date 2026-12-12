@@ -1,0 +1,89 @@
+<section class="folder-sec" id="news">
+          <div class="folder-tab-row">
+            <div class="folder-tab">
+              <span class="sec-no">02</span>
+              <span class="t-ja">最新のお知らせ・公式動画</span>
+              <span class="t-cn">最新动态与官方视频</span>
+              <span class="t-en">Latest News &amp; YouTube</span>
+            </div>
+            <span class="folder-en">Countdown &amp; Official Stream</span>
+          </div>
+          <div class="folder-body">
+            <!-- Resident Flagship Anchor: Commissions status (stopped, verified 2026-12-12) -->
+            <div class="countdown-card countdown-flagship" id="flagship-countdown" role="region" aria-label="コミッション受付状況">
+              <div class="cd-info">
+                <span class="yuzu-badge" id="cd-flagship-badge"><span class="t-ja">◆ 受付停止中 · COMMISSIONS</span><span class="t-cn">◆ 委托停止受理 · COMMISSIONS</span><span class="t-en">◆ COMMISSIONS CLOSED</span></span>
+                <h2 class="cd-title" id="cd-flagship-title">
+                  <span class="t-ja">コミッション受付停止中</span>
+                  <span class="t-cn">个人委托停止受理</span>
+                  <span class="t-en">Commissions Closed</span>
+                </h2>
+                <p class="cd-desc" id="cd-flagship-desc">
+                  <span class="t-ja">ご依頼・Skeb等の受付は現在停止しています。次回の再開時期は未定です。</span>
+                  <span class="t-cn">个人语音委托与 Skeb 目前停止受理，下次重启时间未定。</span>
+                  <span class="t-en">Voice commissions &amp; Skeb are currently closed. The next reopening date is undecided.</span>
+                </p>
+              </div>
+              <div class="cd-capsules">
+                <div class="cd-box"><div class="v" id="cd-d">–</div><div class="u">DAYS</div></div>
+                <div class="cd-box"><div class="v" id="cd-h">–</div><div class="u">HRS</div></div>
+                <div class="cd-box"><div class="v" id="cd-m">–</div><div class="u">MIN</div></div>
+                <div class="cd-box"><div class="v" id="cd-s">–</div><div class="u">SEC</div></div>
+              </div>
+            </div>
+
+            <!-- Track 1: Uniform 2x2 Paged Carousel (Official 16:9 YouTube Videos Only — Zero Tab-Switch Layout Jump) -->
+            <div class="news-flow-stage" id="news-flow-stage" aria-label="公式 YouTube 動画カルーセル">
+              <div class="shorts-shelf-head">
+                <span class="shorts-shelf-title">
+                  <span class="shorts-shelf-mark" aria-hidden="true"><svg width="9" height="10" viewBox="0 0 9 10" fill="currentColor" aria-hidden="true"><path d="M0 0 L9 5 L0 10 Z"/></svg></span>
+                  <span class="t-ja">公式YouTube動画</span>
+                  <span class="t-cn">官方 YouTube 视频</span>
+                  <span class="t-en">Official YouTube Videos</span>
+                </span>
+                <span class="shorts-shelf-sub">OFFICIAL VIDEOS</span>
+              </div>
+
+              <div class="flow-viewport" id="flow-viewport">
+                <div class="flow-track" id="flow-track"></div>
+              </div>
+
+              <div class="flow-dots" id="flow-dots" aria-label="ページ切替"></div>
+            </div>
+
+            <!-- Track 2: Dedicated YouTube-Style 4-Column Vertical Shorts Shelf (Independent Flip, Zero Height Jump) -->
+            <div class="shorts-shelf-stage" id="shorts-shelf-stage" aria-label="公式 YouTube Shorts" hidden>
+              <div class="shorts-shelf-head">
+                <span class="shorts-shelf-title">
+                  <span class="shorts-shelf-mark" aria-hidden="true"><svg width="9" height="10" viewBox="0 0 9 10" fill="currentColor" aria-hidden="true"><path d="M0 0 L9 5 L0 10 Z"/></svg></span>
+                  <span class="t-ja">公式YouTube Shorts</span>
+                  <span class="t-cn">官方 YouTube Shorts</span>
+                  <span class="t-en">Official YouTube Shorts</span>
+                </span>
+                <span class="shorts-shelf-sub">VERTICAL CLIPS</span>
+              </div>
+              <div class="flow-viewport" id="shorts-viewport">
+                <div class="flow-track is-shorts-shelf" id="shorts-track"></div>
+              </div>
+              <div class="flow-dots" id="shorts-dots" aria-label="Shorts ページ切替"></div>
+            </div>
+
+            <!-- v3.0.5.0 Official YouTube Lite-Embed Lightbox (controlled by /admin flag external_youtube_only) -->
+            <div class="yt-lightbox" id="yt-lightbox" role="dialog" aria-modal="true" aria-label="動画プレイヤー" hidden>
+              <div class="yt-lb-glow" id="yt-lb-glow" aria-hidden="true"></div>
+              <div class="yt-lb-card" id="yt-lb-card">
+                <div class="yt-lb-frame-wrap" id="yt-lb-frame-wrap">
+                  <iframe id="yt-lb-iframe" src="" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                  <div class="yt-lb-cap" id="yt-lb-cap" aria-hidden="true"><span class="t-ja">再生数は公式チャンネルに加算されます。</span><span class="t-cn">播放量会计入官方频道</span><span class="t-en">Views count toward the official channel</span></div>
+                  <div class="yt-lb-ident" id="yt-lb-ident" aria-hidden="true">
+                    <img class="yt-lb-ident-bird" src="/assets/brand/noto-bird-theme-coral.webp" alt="" width="54" height="54">
+                    <div class="yt-lb-ident-label">NEXT — TSUBAME RECORD</div>
+                    <div class="yt-lb-ident-title" id="yt-lb-ident-title"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== CENTERPIECE #2: "WE REMEMBER" 10-YEAR DIAL & HEATMAP ==================== -->

@@ -1,0 +1,79 @@
+<div class="heat-tip" id="heat-tip" role="tooltip"></div>
+
+  <!-- Age Gate Modal -->
+  <div class="gate-overlay" id="gate" hidden>
+    <div class="gate-card" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+      <span class="yuzu-badge"><span class="t-ja">年齢確認</span><span class="t-cn">年龄确认</span><span class="t-en">Age Verification</span></span>
+      <h3 id="gate-title"><span class="t-ja">18歳以上ですか？</span><span class="t-cn">确认您已年满 18 岁？</span><span class="t-en">Are you 18 or older?</span></h3>
+      <p><span class="t-ja">「R18を含む」に切り替えると、成人向け作品の書誌情報（作品ID・発売日・サークル・タグ・タイトル）が表示されます。ジャケット画像は掲載していません。</span><span class="t-cn">切换到「包含 R18」后，将显示成人向作品的书目信息（作品ID、发售日、社团、标签与标题）。本站不展示封面图片。</span><span class="t-en">Switching to “Include R18” displays bibliographic information for adult works (ID, release date, circle, tags, and title). No cover images are shown.</span></p>
+      <div class="gate-btns">
+        <button class="btn btn-primary" type="button" id="gate-yes">
+          <span class="t-ja">はい、18歳以上です</span><span class="t-cn">是，我已满 18 岁</span><span class="t-en">Yes, 18+</span>
+        </button>
+        <button class="btn btn-soft" type="button" id="gate-no">
+          <span class="t-ja">戻る</span><span class="t-cn">返回</span><span class="t-en">Cancel</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Owner Console Modal (Live X OAuth 2.0 PKCE + Cloudflare Pages Functions/KV) -->
+  <div class="gate-overlay" id="owner-modal" hidden>
+    <div class="gate-card owner-card" role="dialog" aria-modal="true" aria-labelledby="owner-modal-title">
+      <span class="yuzu-badge">CONTACT · 窓口</span>
+      <h3 id="owner-modal-title">
+        <span class="t-ja">ご本人様・関係者様窓口</span>
+        <span class="t-cn">权利人及本人联络窗口</span>
+        <span class="t-en">Rights &amp; Artist Inquiry</span>
+      </h3>
+
+      <!-- State A: Unauthenticated View (Low-key, standard rights-holder notice + zero-auth pre-filled mailto + X OAuth) -->
+      <div id="owner-view-guest">
+        <p class="t-ja">ご本人様・関係者様からの修正・非公開・閉鎖・引き継ぎのご連絡を承る窓口です。</p>
+        <p class="t-cn">供本人或相关权利方联系的窗口，可提出对本站的修正、非公开、关闭或接管请求。</p>
+        <p class="t-en">A contact window for the artist herself or her representatives, for requests to correct, unpublish, close, or hand over this site.</p>
+        <div class="gate-btns" style="flex-wrap:wrap;">
+          <a class="btn btn-primary" id="owner-oauth-go" href="/api/owner/login">
+            <span class="t-ja">X公式画面で本人確認</span><span class="t-cn">通过 X 官方页即时验证</span><span class="t-en">Instant Verify on x.com</span> →
+          </a>
+          <a class="btn btn-soft" id="owner-mailto-go" href="mailto:contact@example.com?subject=%E3%80%90%E9%9D%9E%E5%85%AC%E9%96%8B%E3%83%BB%E8%AA%BF%E6%95%B4%E3%81%AE%E3%81%94%E4%BE%9D%E9%A0%BC%E3%80%91tsubame-fansite&body=%E6%9C%AC%E3%82%B5%E3%82%A4%E3%83%88%EF%BC%88tsubame-fansite%EF%BC%89%E3%81%AE%E9%9D%9E%E5%85%AC%E9%96%8B%E3%83%BB%E6%8E%B2%E8%BC%89%E8%AA%BF%E6%95%B4%E3%82%92%E5%B8%8C%E6%9C%9B%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%0A" >
+            <span class="t-ja">メールで連絡する（ログイン不要）</span><span class="t-cn">一键发邮件联系（无需登录）</span><span class="t-en">Send Email (No Login)</span> ↗
+          </a>
+        </div>
+        <ul class="owner-spec-list">
+          <li>
+            <span class="t-ja"><b>認証規格</b>：X OAuth 2.0（PKCE）</span>
+            <span class="t-cn"><b>认证协议</b>：X OAuth 2.0（PKCE）</span>
+            <span class="t-en"><b>Protocol</b>: X OAuth 2.0 (PKCE)</span>
+          </li>
+          <li>
+            <span class="t-ja"><b>要求スコープ</b>：users.read / tweet.read（本人・権利者確認のみに利用）</span>
+            <span class="t-cn"><b>请求权限</b>：users.read / tweet.read（仅用于身份核验）</span>
+            <span class="t-en"><b>Scopes</b>: users.read / tweet.read (used solely for identity verification)</span>
+          </li>
+          <li>
+            <span class="t-ja"><b>連携の解除</b>：Xの<a href="https://x.com/settings/applications" target="_blank" rel="noopener">連携アプリ管理 ↗</a> から取り消せます</span>
+            <span class="t-cn"><b>撤销授权</b>：可通过 X「<a href="https://x.com/settings/applications" target="_blank" rel="noopener">关联应用管理 ↗</a>」随时解除</span>
+            <span class="t-en"><b>Revocation</b>: Available via X <a href="https://x.com/settings/applications" target="_blank" rel="noopener">Connected Apps ↗</a></span>
+          </li>
+        </ul>
+        <div class="gate-btns" style="margin-top:8px;">
+          <button class="btn btn-soft" type="button" id="owner-modal-close">
+            <span class="t-ja">閉じる</span><span class="t-cn">关闭</span><span class="t-en">Close</span>
+          </button>
+        </div>
+        <p id="owner-local-hint" style="margin-top:8px;font-size:0.72rem;color:var(--coral-deep);display:none;">
+          <span class="t-ja">※プレビュー環境ではX認証機能は動作しません。公開ページ（example.com）よりご利用ください。</span>
+          <span class="t-cn">※ 预览环境下 X 验证功能不可用，请在公开页面（example.com）使用。</span>
+          <span class="t-en">※ X verification does not work in the preview environment; please use the public page (example.com).</span>
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Floating Back-to-Top Button -->
+  <button type="button" class="back-top-btn" id="back-top-btn" aria-label="ページ上部へ戻る" title="ページ上部へ戻る">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
